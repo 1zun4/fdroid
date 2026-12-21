@@ -1,0 +1,12 @@
+repo_url: https://1zun4.github.io/fdroid/repo
+repo_name: Izuna Seikatsu
+repo_description: Apps by Izuna Seikatsu, built and signed on GitHub.
+repo_icon: icon.png
+archive_older: 0
+repo_keyalias: repokey
+keystore: keystore.p12
+keystorepass:
+  env: FDROID_KEYSTORE_PASSWORD
+keypass:
+  env: FDROID_KEYSTORE_PASSWORD
+keydname: CN=Izuna Seikatsu, O=CCBlueX
