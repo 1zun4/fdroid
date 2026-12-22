@@ -1,0 +1,8 @@
+Fixes Share and the first scan, which closed the app on many phones.
+
+- Letters fill themselves in without an AI key, deadlines included
+- Trash: look at deleted documents and put them back
+- Signatures, notes and highlights are never lost, not even offline
+- Several phones can work in one library; update all of them together
+- Documents open every time on Android 9 to 13
+- PDFs with a password, currencies other than the euro
