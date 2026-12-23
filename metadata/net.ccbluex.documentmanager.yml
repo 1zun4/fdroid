@@ -1,7 +1,9 @@
 AntiFeatures:
   NonFreeDep:
+    de-DE: Google ML Kit erkennt Text und QR-Codes und stellt den Kamerascanner.
     en-US: Google ML Kit reads text and QR codes and runs the camera scanner.
   NonFreeNet:
+    de-DE: KI-Dienste (Gemini, Claude, OpenAI) tragen auf Wunsch und mit deinem eigenen Schlüssel Angaben ein.
     en-US: Optional AI services (Gemini, Claude, OpenAI) fill in document details with your own key.
 Categories:
   - Office
@@ -12,17 +14,10 @@ IssueTracker: https://github.com/1zun4/DocumentManager/issues
 Changelog: https://github.com/1zun4/DocumentManager/releases
 
 Name: Document Manager
-Summary: Scan, sort and file paperwork
-Description: |-
-  Scans paperwork with the camera or a network printer, fills in title, sender, date and payment details, and files it into a folder on the phone, a WebDAV or SMB share, or Paperless-ngx. No account, no ads.
 
-  * Letters are read on the phone, and a deadline becomes a reminder with one tap
-  * The search finds words inside your files, with filters for year, sender and type and the total of the amounts
-  * Pay bills by GiroCode or your bank app, with reminders before they are due
-  * Black out what others needn't see before you share a document
-  * What you found as one Zip with an overview, for example for the tax advisor
-  * Several libraries side by side
-  * Reader with dark pages, text mode, search, notes and signatures
-  * PDF tools to turn, split, combine, compress, sign and protect documents
+Builds:
+  - versionName: 0.2.0
+    versionCode: 2
 
-  With your own Gemini, Claude or OpenAI key, whole stacks of pages are split and sorted too.
+  - versionName: 0.3.0
+    versionCode: 3

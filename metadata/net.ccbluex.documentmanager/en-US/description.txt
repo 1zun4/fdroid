@@ -1,0 +1,12 @@
+Scans paperwork with the camera or a network printer, fills in title, sender, date and payment details, and files it into a folder on the phone, a WebDAV or SMB share, or Paperless-ngx. No account, no ads.
+
+* Letters are read on the phone, and a deadline becomes a reminder with one tap
+* The search finds words inside your files, with filters for year, sender and type and the total of the amounts
+* Pay bills by GiroCode or your bank app, with reminders before they are due
+* Black out what others needn't see before you share a document
+* What you found as one Zip with an overview, for example for the tax advisor
+* Several libraries side by side
+* Reader with dark pages, text mode, search, notes and signatures
+* PDF tools to turn, split, combine, compress, sign and protect documents
+
+With your own Gemini, Claude or OpenAI key, whole stacks of pages are split and sorted too.
