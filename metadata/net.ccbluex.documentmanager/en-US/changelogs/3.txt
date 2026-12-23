@@ -1,0 +1,7 @@
+- Search inside files that were already there, with filters and totals
+- Everything you found as one Zip with an overview
+- Black out what others needn't see, and put both sides of an ID on one page
+- App lock with fingerprint or screen lock
+- Unfinished scans wait on the home screen, also after a restart
+- A folder that is suddenly empty is noticed, for example without the disk of a NAS
+- German

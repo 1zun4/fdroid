@@ -1,0 +1,7 @@
+- Suche in Dateien, die schon da waren, mit Filtern und Summen
+- Alles Gefundene als eine Zip-Datei mit Übersicht
+- Schwärzen, was andere nicht sehen müssen, und beide Seiten eines Ausweises auf eine Seite bringen
+- App-Sperre mit Fingerabdruck oder Displaysperre
+- Angefangene Scans warten auf der Startseite, auch nach einem Neustart
+- Ein plötzlich leerer Ordner fällt auf, zum Beispiel wenn die Festplatte im NAS fehlt
+- Die App spricht Deutsch
