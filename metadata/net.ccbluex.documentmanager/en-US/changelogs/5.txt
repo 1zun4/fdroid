@@ -1,0 +1,7 @@
+- Photos of letters are cut out and straightened
+- Letters from a NAS or server open without a connection once you have opened them
+- The app says where a document went after saving
+- Reminders come again until you tick them off, and never at night
+- Sign in again when a password or address changed, the library stays the same
+- Pages of a new scan in full size
+- Papers about a year, also those written later

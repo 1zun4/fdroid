@@ -5,6 +5,8 @@ Scans paperwork with the camera or a network printer, fills in title, sender, da
 * Pay bills by GiroCode or your bank app, with reminders before they are due
 * Black out what others needn't see before you share a document
 * What you found as one Zip with an overview, for example for the tax advisor
+* Photos of letters are cut out and straightened
+* Letters from a server open without a connection once you have opened them
 * Several libraries side by side
 * Reader with dark pages, text mode, search, notes and signatures
 * PDF tools to turn, split, combine, compress, sign and protect documents

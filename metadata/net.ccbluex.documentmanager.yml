@@ -24,3 +24,6 @@ Builds:
 
   - versionName: 0.3.1
     versionCode: 4
+
+  - versionName: 0.4.0
+    versionCode: 5

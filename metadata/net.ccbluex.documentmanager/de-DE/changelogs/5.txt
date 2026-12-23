@@ -1,0 +1,7 @@
+- Fotos von Briefen werden ausgeschnitten und begradigt
+- Briefe vom NAS oder Server öffnen sich ohne Verbindung, wenn du sie schon einmal geöffnet hast
+- Nach dem Speichern sagt die App, wo das Dokument liegt
+- Erinnerungen kommen wieder, bis du sie abhakst, und nie in der Nacht
+- Neu anmelden bei neuem Passwort oder neuer Adresse, die Ablage bleibt dieselbe
+- Seiten neuer Scans in voller Größe
+- Papiere zu einem Jahr, auch später geschriebene

@@ -5,6 +5,8 @@ Scannt Papiere mit der Kamera oder einem Netzwerkdrucker, trägt Titel, Absender
 * Rechnungen per GiroCode oder Bank-App bezahlen, mit Erinnerung vor der Fälligkeit
 * Schwärzen, was andere nicht sehen müssen, bevor du ein Dokument teilst
 * Alles Gefundene als eine Zip-Datei mit Übersicht, zum Beispiel für die Steuerberatung
+* Fotos von Briefen werden ausgeschnitten und begradigt
+* Briefe von einem Server öffnen sich ohne Verbindung, wenn du sie schon einmal geöffnet hast
 * Mehrere Ablagen nebeneinander
 * Lesen mit dunklen Seiten, Textansicht, Suche, Notizen und Unterschrift
 * PDF-Werkzeuge zum Drehen, Aufteilen, Zusammenfügen, Verkleinern, Unterschreiben und Schützen
