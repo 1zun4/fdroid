@@ -1,0 +1,1 @@
+- With a Paperless library, “Undo” after deleting and “Put back” closed the app. Both bring the document back now.

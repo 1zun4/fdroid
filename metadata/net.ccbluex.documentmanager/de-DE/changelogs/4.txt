@@ -1,0 +1,1 @@
+- Mit einer Ablage in Paperless schloss sich die App bei „Rückgängig“ nach dem Löschen und bei „Zurückholen“. Beides holt das Dokument jetzt zurück.
