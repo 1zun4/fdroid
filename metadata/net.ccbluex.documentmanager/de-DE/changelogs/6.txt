@@ -1,0 +1,6 @@
+- Alle Dokumente vom NAS oder Server kommen von selbst aufs Handy und öffnen sich ohne Verbindung
+- Briefe ausfüllen und unterschreiben, auch auf Scans
+- Rückgängig nach jeder Änderung an einem PDF, und frühere Versionen
+- Briefe, die schon vor der App da waren, zeigen Datum, Absender und Art von selbst
+- GiroCode mit einer Bank-App auf demselben Handy teilen
+- „Bezahlt“ kommt auch im WLAN ohne Internet beim NAS an

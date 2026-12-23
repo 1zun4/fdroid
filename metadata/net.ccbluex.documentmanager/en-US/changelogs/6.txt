@@ -1,0 +1,6 @@
+- Every document of a NAS or server comes to the phone by itself and opens without a connection
+- Fill in and sign letters, on scans too
+- Undo after every change of a PDF, and earlier versions
+- Letters that were there before the app show date, sender and type by themselves
+- Share a GiroCode with a bank app on the same phone
+- Marks reach a NAS in a Wi-Fi without internet

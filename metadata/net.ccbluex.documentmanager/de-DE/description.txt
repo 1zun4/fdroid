@@ -1,14 +1,15 @@
 Scannt Papiere mit der Kamera oder einem Netzwerkdrucker, trägt Titel, Absender, Datum und Zahlungsdaten ein und legt sie in einem Ordner auf dem Handy, auf einem Netzlaufwerk (SMB), über WebDAV oder in Paperless-ngx ab. Ohne Konto, ohne Werbung.
 
-* Briefe werden auf dem Handy gelesen, aus einer Frist wird mit einem Tippen eine Erinnerung
+* Briefe werden auf dem Handy gelesen, auch die alten in deinem Ordner, aus einer Frist wird mit einem Tippen eine Erinnerung
 * Die Suche findet Wörter in deinen Dateien, filtert nach Jahr, Absender und Art und rechnet die Beträge zusammen
 * Rechnungen per GiroCode oder Bank-App bezahlen, mit Erinnerung vor der Fälligkeit
 * Schwärzen, was andere nicht sehen müssen, bevor du ein Dokument teilst
 * Alles Gefundene als eine Zip-Datei mit Übersicht, zum Beispiel für die Steuerberatung
 * Fotos von Briefen werden ausgeschnitten und begradigt
-* Briefe von einem Server öffnen sich ohne Verbindung, wenn du sie schon einmal geöffnet hast
+* Dokumente vom NAS oder Server kommen von selbst aufs Handy und öffnen sich ohne Verbindung
+* Briefe ausfüllen und unterschreiben, auch auf Scans
 * Mehrere Ablagen nebeneinander
-* Lesen mit dunklen Seiten, Textansicht, Suche, Notizen und Unterschrift
-* PDF-Werkzeuge zum Drehen, Aufteilen, Zusammenfügen, Verkleinern, Unterschreiben und Schützen
+* Lesen mit dunklen Seiten, Textansicht, Suche und Notizen
+* PDF-Werkzeuge zum Drehen, Aufteilen, Zusammenfügen, Verkleinern und Schützen, mit Rückgängig
 
 Mit einem eigenen Schlüssel für Gemini, Claude oder OpenAI werden auch ganze Stapel getrennt und einsortiert.
