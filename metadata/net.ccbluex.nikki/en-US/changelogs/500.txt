@@ -1,0 +1,9 @@
+Curves: how much of each dose is estimated to be left, with the source of the half-life, and a half-life calculator.
+
+Symptoms: a short question once a week, and any symptom on any day.
+
+Health Connect: sleep, heart rate, blood pressure and more, read on your phone only.
+
+A forecast for your weight as an honest range. 60 more facts with sources.
+
+Reminders and the backup folder no longer get lost while Nikki opens.
