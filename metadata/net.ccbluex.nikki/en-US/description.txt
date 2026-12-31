@@ -1,9 +1,11 @@
 Nikki, a diary for hormones, peptides and vitamins, is a modified version of Mona.
 
-* Schedules with reminders, also for injections, gel, patches and tablets
+* Schedules with cycles, pauses and reminders, also for injections, gel, patches and tablets
 * Every dose with its injection site, and a suggestion for the next one
 * Vitamins and minerals with their meal, A-Z tablets, and "Just taken" with one tap
-* Weight with its trend, values from a scale and tape measurements
+* Weight with its trend, values from a scale, tape measurements and food
+* Mi Fit and YAZIO can be linked, their data goes straight to your phone
+* Vials from powder to the last dose: strength, liquid added later and how much to draw
 * Supplies that count down with every dose
 * An estimate of your estradiol level, adjusted to your blood tests
 * Import from Mona with a preview, and a daily backup in a folder you choose
