@@ -1,7 +1,9 @@
-Nikki, a diary for hormones, peptides and vitamins, is a modified version of Mona. So far it does what Mona does and a little more; peptides, vitamins and weight follow.
+Nikki, a diary for hormones, peptides and vitamins, is a modified version of Mona.
 
 * Schedules with reminders, also for injections, gel, patches and tablets
 * Every dose with its injection site, and a suggestion for the next one
+* Vitamins and minerals with their meal, A-Z tablets, and "Just taken" with one tap
+* Weight with its trend, values from a scale and tape measurements
 * Supplies that count down with every dose
 * An estimate of your estradiol level, adjusted to your blood tests
 * Import from Mona with a preview, and a daily backup in a folder you choose

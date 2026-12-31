@@ -1,0 +1,5 @@
+Vitamine und Mineralstoffe: Dosis in mg, µg oder IE, vor, zu oder nach dem Essen, und A-Z-Tabletten mit allen Inhaltsstoffen. „Eben genommen“ trägt eine Dosis mit einem Tipp ein, auf der Startseite und in der Erinnerung.
+
+Der neue Tab Körper zeigt dein Gewicht mit Trend und Ziel, Werte einer Waage und Maße. CSV-Dateien lassen sich importieren.
+
+176 Fakten mit Quellen, darunter Semaglutid und Tirzepatid. Erinnerungen stimmen auch nach einem Wechsel der Zeitzone.

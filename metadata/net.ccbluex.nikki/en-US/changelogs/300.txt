@@ -1,0 +1,5 @@
+Vitamins and minerals: a dose in mg, µg or IU, before, with or after a meal, and A-Z tablets with all their ingredients. "Just taken" enters a dose with one tap, on Home and in the reminder.
+
+The new tab Body shows your weight with its trend and a goal, values from a scale and tape measurements. CSV files can be imported.
+
+176 facts with sources, among them semaglutide and tirzepatide. Reminders stay right after a change of time zone.
