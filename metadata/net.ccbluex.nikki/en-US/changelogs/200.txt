@@ -1,0 +1,5 @@
+A backup from Mona can now be imported into a diary that already has entries. A preview shows what is new, what changed and what you deleted in Nikki, and the same file twice adds nothing.
+
+Once a day, Nikki can save a backup in a folder you choose. A backup of Nikki can be restored.
+
+New in the settings: 69 facts on vitamins, minerals, medicines and body values, each with its source one tap away.

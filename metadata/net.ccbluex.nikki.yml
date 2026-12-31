@@ -13,3 +13,5 @@ AllowedAPKSigningKeys: 31ea580a16db39fe0b2cadab33a9b5e4a785de4efbf2d5a5662783d1e
 Builds:
   - versionName: 0.1.0
     versionCode: 100
+  - versionName: 0.2.0
+    versionCode: 200

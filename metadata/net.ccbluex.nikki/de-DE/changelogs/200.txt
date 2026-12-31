@@ -1,0 +1,5 @@
+Eine Sicherung aus Mona lässt sich jetzt in ein Tagebuch importieren, das schon Einträge hat. Eine Vorschau zeigt, was neu ist, was sich geändert hat und was du in Nikki gelöscht hast. Dieselbe Datei zweimal fügt nichts hinzu.
+
+Einmal am Tag kann Nikki eine Sicherung in einem Ordner deiner Wahl speichern und sie auch wiederherstellen.
+
+Neu in den Einstellungen: 69 Fakten zu Vitaminen, Mineralstoffen, Medikamenten und Körperwerten, jeder mit seiner Quelle einen Tipp entfernt.
