@@ -1,0 +1,15 @@
+Categories:
+  - Sports & Health
+License: AGPL-3.0-only
+AuthorName: Izuna Seikatsu
+SourceCode: https://github.com/1zun4/nikki
+IssueTracker: https://github.com/1zun4/nikki/issues
+Changelog: https://github.com/1zun4/nikki/releases
+
+Name: Nikki
+
+AllowedAPKSigningKeys: 31ea580a16db39fe0b2cadab33a9b5e4a785de4efbf2d5a5662783d1e38ad604
+
+Builds:
+  - versionName: 0.1.0
+    versionCode: 100

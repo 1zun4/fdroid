@@ -11,5 +11,6 @@ Fingerprint: `3A D6 9A A8 68 E4 4C CF 9D 03 EA 23 B9 A2 DA 80 60 EC C0 F5 23 DE 
 | App | Source |
 |---|---|
 | Document Manager | [1zun4/DocumentManager](https://github.com/1zun4/DocumentManager) |
+| Nikki | [1zun4/nikki](https://github.com/1zun4/nikki) |
 
 Each app keeps its own license.

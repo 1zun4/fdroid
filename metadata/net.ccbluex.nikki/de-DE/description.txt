@@ -1,0 +1,9 @@
+Nikki, ein Tagebuch für Hormone, Peptide und Vitamine, ist eine veränderte Fassung von Mona. Diese erste Version kann, was Mona kann; Peptide, Vitamine und Gewicht folgen.
+
+* Pläne mit Erinnerungen, auch für Injektionen, Gel, Pflaster und Tabletten
+* Jede Einnahme mit ihrer Injektionsstelle und einem Vorschlag für die nächste
+* Vorräte, die mit jeder Einnahme weniger werden
+* Eine Schätzung deines Östradiolspiegels, angepasst an deine Blutwerte
+* Alles bleibt auf deinem Handy, ohne Konto
+
+Kein medizinischer Rat.
