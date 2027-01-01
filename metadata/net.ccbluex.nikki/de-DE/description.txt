@@ -11,8 +11,9 @@ Nikki, ein Tagebuch für Hormone, Peptide und Vitamine, ist eine veränderte Fas
 * Fortschrittsfotos, die in der App bleiben, und ein Nachthimmel deiner Dosistage
 * Eine Schätzung deines Östradiolspiegels, angepasst an deine Blutwerte, und Kurven für andere Wirkstoffe
 * Symptome, eine Gewichtsprognose als Spanne und Werte aus Health Connect
-* Import aus Mona mit Vorschau und eine tägliche Sicherung in einem Ordner deiner Wahl
-* Aussagen über Medikamente und Nährstoffe mit ihrer Quelle
+* Import aus Mona und Peptide Tracker mit Vorschau und eine tägliche Sicherung in einem Ordner deiner Wahl
+* Mehrere Menschen auf einem Handy, jeder mit eigenem Tagebuch
+* Eine Bibliothek mit einer Seite je Wirkstoff und ein kurzer Kurs, jede Aussage mit ihrer Quelle
 * Alles bleibt auf deinem Handy, ohne Konto
 
 Kein medizinischer Rat.

@@ -1,0 +1,7 @@
+Household: several people on one phone, each with their own diary and reminders.
+
+Import from Peptide Tracker: schedules, doses, vials, packs, sites and notes, with a preview.
+
+A library with a page for every compound, and a short course, both only from sourced facts.
+
+Notes on schedules and supplies. 28 more facts, 671 in total.
