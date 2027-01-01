@@ -25,3 +25,5 @@ Builds:
     versionCode: 600
   - versionName: 0.7.0
     versionCode: 700
+  - versionName: 0.8.0
+    versionCode: 800
