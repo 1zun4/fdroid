@@ -6,7 +6,9 @@ Nikki, a diary for hormones, peptides and vitamins, is a modified version of Mon
 * Weight with its trend, values from a scale, tape measurements and food
 * Mi Fit and YAZIO can be linked, their data goes straight to your phone
 * Vials from powder to the last dose: strength, liquid added later and how much to draw
-* Supplies that count down with every dose
+* Pens by clicks, nasal sprays, capsules and packs that count down with every dose
+* Lab values with a chart each, and everything on one time axis
+* Progress photos that stay in the app, and a night sky of your dose days
 * An estimate of your estradiol level, adjusted to your blood tests, and curves for other compounds
 * Symptoms, a weight forecast as a range, and values from Health Connect
 * Import from Mona with a preview, and a daily backup in a folder you choose

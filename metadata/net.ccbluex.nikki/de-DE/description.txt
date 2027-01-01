@@ -6,7 +6,9 @@ Nikki, ein Tagebuch für Hormone, Peptide und Vitamine, ist eine veränderte Fas
 * Gewicht mit Trend, Werte einer Waage, Maße und Essen
 * Mi Fit und YAZIO lassen sich verbinden, ihre Daten kommen direkt aufs Handy
 * Vials vom Pulver bis zur letzten Dosis: Stärke, später zugegebene Flüssigkeit und wie viel du aufziehst
-* Vorräte, die mit jeder Einnahme weniger werden
+* Pens nach Klicks, Nasensprays, Kapseln und Packungen, die mit jeder Einnahme weniger werden
+* Laborwerte mit je einem Diagramm, und alles auf einer Zeitachse
+* Fortschrittsfotos, die in der App bleiben, und ein Nachthimmel deiner Dosistage
 * Eine Schätzung deines Östradiolspiegels, angepasst an deine Blutwerte, und Kurven für andere Wirkstoffe
 * Symptome, eine Gewichtsprognose als Spanne und Werte aus Health Connect
 * Import aus Mona mit Vorschau und eine tägliche Sicherung in einem Ordner deiner Wahl
